@@ -65,6 +65,12 @@ export HIVE_APP_BASE="https://your-backend.example.com"
 Wire up the real endpoint in `app_sync()` where the sample `POST` is commented
 out.
 
+## Related projects
+
+- [hive-sensor-v2](https://github.com/jedwardo-pb/hive-sensor-v2) — firmware for the battery sensor nodes
+- [hive-sensor-hardware](https://github.com/jedwardo-pb/hive-sensor-hardware) — case and PCB for the sensor
+- [hive-sensor-monitor](https://github.com/jedwardo-pb/hive-sensor-monitor) — logger, dashboard and receiver firmware
+
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
